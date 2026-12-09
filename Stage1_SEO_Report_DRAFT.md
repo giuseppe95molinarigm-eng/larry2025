@@ -2,6 +2,7 @@
 **Client:** larry2025 · **Order:** Fiverr #948453283 · **Status:** DRAFT v0.1 for internal review (not yet sent to client)
 
 Books:
+
 1. **Shaarei Kedushah (Gates of Holiness): The Levitz Edition** — forthcoming, hardcover 7×10, ~316 pp., bilingual (vocalized Hebrew + phrase-by-phrase English). **PRIORITY.**
 2. **InnerOhr: Awakening** — published, hardcover 6×9, 499 pp., $29.99, ISBN 979-8994844908, ASIN B0GWHYG79Y.
 
