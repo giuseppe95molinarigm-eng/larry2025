@@ -201,7 +201,8 @@ At $29.99 the royalty is only ≈ $5.20, because of the 499-page print cost. Opt
 
 ---
 
-## PART C — Implementation guide (client does it; no account access needed)
+## PART C — Implementation
+After the client approves everything (cover included), we can upload all of it to KDP for him; we would need access only at that final stage. If he prefers to keep his credentials private, he can follow the steps below himself.
 **Shaarei Kedushah (unpublished draft in KDP):**
 1. KDP › Bookshelf › title › *Edit hardcover details*.
 2. Enter the title, subtitle, series and contributors exactly as approved (A3).
