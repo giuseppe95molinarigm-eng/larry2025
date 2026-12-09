@@ -84,7 +84,7 @@ KDP hardcover print cost (US, black & white): about $6.80 + $0.012 per page. For
 | **$34.99** | **~$10.40** |
 | $39.99 | ~$13.40 |
 
-**Recommendation: $34.99.** English-only paperback competitors sell for about $35. Bilingual hardcover *seforim* usually sell for $30–$45. A bilingual hardcover at $34.99 looks like good value next to them. At $39.99 the book would still be credible, but the free online alternatives make a strong price argument harder. Set the UK/EU/CA/AU prices in KDP by hand, rounded to local price points (for example £27.99, €32.99, CA$47.99, AU$54.99), instead of using automatic conversion. **[VERIFY with the final exchange rate when you list]**
+**Recommendation: $34.99.** English-only paperback competitors sell for about $35. Authoritative Torah hardcovers on Amazon sell for $25.91–$39.95 (Steinsaltz, *A Concise Guide to the Torah*: $39.95). See the B1b data. A bilingual hardcover at $34.99 looks like good value next to them. At $39.99 the book would still be credible, but the free online alternatives make a strong price argument harder. Set the UK/EU/CA/AU prices in KDP by hand, rounded to local price points (for example £27.99, €32.99, CA$47.99, AU$54.99), instead of using automatic conversion. **[VERIFY with the final exchange rate when you list]**
 
 ### A7. Book description (DRAFT — pending manuscript review)
 Written independently for this edition. The bracketed items must be checked against the client's introduction and table of contents before we send anything.
@@ -117,6 +117,7 @@ Written independently for this edition. The bracketed items must be checked agai
 ### B1. Audit of the current listing (screenshot, 9 Dec)
 | Item | Finding | Action |
 |---|---|---|
+| Sales rank | BSR #3,977,245 in Books (9 Dec) | Baseline for the before/after report |
 | Category | Judaism › Movements › Orthodox (from the breadcrumb) | Keep it, and add the Kabbalah/Mysticism category and a Jewish self-improvement category (B4) |
 | Reviews | 1 review (5.0★) | Main conversion weakness. Use ARC/review outreach in Stage 2 (Editorial Reviews in Author Central) |
 | Description | Strong content. A formatting bug: the bullet list runs straight into "Rather than presenting…" with no paragraph break | Fix the HTML (B3) |
@@ -124,6 +125,27 @@ Written independently for this edition. The bracketed items must be checked agai
 | Title | Long title with good terms (Torah, Kabbalistic, Chazal, Zohar). "Guide" signals a practical book | Do not change it (changing a live title creates a new edition) |
 | Author Central | Not confirmed | Stage 2 |
 | Cross-link with Shaarei Kedushah | None yet | Series + A+ cross-promotion (Stage 2) |
+
+### B1b. Amazon search data — query "Torah-Kabbalistic Guide" (Books, US, 9 Dec 2026, 315 results)
+| Book | Format / price | Rating | BSR (Books) | Takeaway |
+|---|---|---|---|---|
+| **InnerOhr: Awakening** (Levitz, 2026) | HC $29.99 | 5.0 (1) | **#3,977,245** | Ranks #1 for its own subtitle phrase, but nobody searches that phrase. Sales velocity is close to zero. Discoverability through keywords is the main problem. |
+| The Torah (Annotated Edition) – J. Halev (2026) | PB $24.99 | 4.3 (26) | #151,295 | A long, descriptive subtitle stuffed with search terms ranks well. Reviews drive conversion. |
+| Kabbalistic Tarot – Krafchow (2005) | PB $14.06 | 4.2 (166) | #227,228 | Occult intent: different audience |
+| A Concise Guide to the Torah – Steinsaltz (2021) | **HC $39.95** | 4.9 (20) | #516,774 (Kindle) | Price ceiling for an authoritative Torah hardcover |
+| Torah as a Guide to Enlightenment – Cousens (2011) | HC $91.20 | 4.2 (22) | #2,794,399 | Not a price benchmark (inflated reseller price) |
+| The Aura of Torah – Tabick (2014) | PB $34.95 | 4.4 (14) | #1,718,709 | Kabbalistic-Hasidic commentary |
+| Kabbalah: Ultimate Guide for Beginners – M. Silva (2021) | PB $13.69 | 4.4 (326) | #109,962 | Mass-market beginner "Hermetic/Qabalah" book: this is not our buyer |
+| Kabbalistic Astrology – Dobin (1999) | PB $17.00 | 4.7 (38) | #278,582 | Occult intent |
+| Torah Numerology – **Yosef Sebag** (2023) | PB $11.52 / HC $29.02 | 4.6 (19) | #1,046,132 | Sebag publishes on Amazon, so his *Shaarei Kedusha* translation is very likely a direct competitor **[VERIFY]** |
+| Tikunei Zohar in English Hebrew (2026) | PB $14.00 | 5.0 (1) | #680,554 | New bilingual Kabbalah texts are entering the market at low prices |
+| Sitrei Torah Introductions – Tzadok (2025) | PB $24.99 / HC $25.91 (list $29.99) | 4.8 (20) | n/a | Closest comparable to InnerOhr: a serious Torah-Kabbalah author with a series and steady reviews |
+
+**Findings**
+1. **Broad "Kabbalah" searches mix Jewish and occult intent** (tarot, astrology, Hermetic Qabalah). Our keywords must always pair Kabbalah with Torah or Jewish qualifiers (Arizal, Chaim Vital, Chazal, mussar, avodas Hashem, Orthodox). Generic "kabbalah" terms alone would bring the wrong clicks.
+2. **Price:** comparable Torah/Kabbalah hardcovers sell for **$25.91–$39.95**. InnerOhr at $29.99 is in the normal range, so price is not the barrier. Visibility and reviews are.
+3. **Reviews:** the comparable titles that sell have 14–26+ reviews. InnerOhr has 1. Collecting reviews (an ARC team, readers from the InnerOhr.com community, Editorial Reviews in Author Central) is the main conversion lever for Stage 2.
+4. **Sebag** is an active Amazon author in this niche. Benchmark his *Shaarei Kedusha* edition directly (price, format, reviews, BSR).
 
 ### B2. Positioning
 *Awakening* is a **Torah-based guide to inner growth**: emotional repair, middot, speech, relationships, livelihood and dveikut. It is rooted in Chazal, the Zohar and the Arizal as transmitted by R. Chaim Vital. That gives it a natural link to *Shaarei Kedushah*: one book offers guided practice, the other is the classical source. Readers of either book are likely buyers of the other.
