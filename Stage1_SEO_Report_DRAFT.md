@@ -30,6 +30,7 @@ English editions of *Shaarei Kedushah* found during research (retailer data; Ama
 **Free-alternative risk.** Free translations exist (Sefaria, dafyomi). The listing must sell what a free PDF cannot: a permanent hardcover *sefer*, vocalized original text, and a learnable phrase-by-phrase layout.
 
 ### A2. Target audience
+
 - **Primary:** Orthodox and traditional English-speaking learners of Mussar and Kabbalah (US, plus UK, CA and AU as secondary markets) who want the original text in a learnable format.
 - **Secondary:** Ba'alei teshuvah and adult learners improving their Hebrew; rabbis and teachers preparing shiurim; gift buyers (hardcover *sefer* for bar mitzvah, chatan, teachers).
 - **Tertiary:** Academic and serious general readers of Jewish mysticism (Lurianic school, R. Chaim Vital).
@@ -39,6 +40,7 @@ English editions of *Shaarei Kedushah* found during research (retailer data; Ama
 Current working title: *Shaarei Kedushah (Gates of Holiness)* — *Vocalized Hebrew with Phrase-by-Phrase English Translation* — The Levitz Edition.
 
 Recommended metadata (title and subtitle fields carry the most search weight):
+
 - **Title:** Shaarei Kedushah – Gates of Holiness
 - **Subtitle:** Rabbi Chaim Vital's Classic Guide to Holiness and Divine Inspiration — Vocalized Hebrew with Phrase-by-Phrase English Translation (The Levitz Edition)
 - **Series:** InnerOhr (this links it to *Awakening* on Amazon) **[NEEDS CLIENT INPUT: confirm series name and numbering]**
@@ -61,6 +63,7 @@ Each field holds up to 50 characters. The fields do not repeat words already in 
 | 7 | `seforim gift for yeshiva student rabbi` | Gift and hardcover intent |
 
 Notes:
+
 - If "Chaim Vital" cannot go in the subtitle, replace field 5 with `rabbi chaim vital gates holiness english`.
 - Option to test after launch: one field in Hebrew script (`שערי קדושה חיים ויטאל`). Amazon.com indexes it, but search volume there is low. **[VERIFY with live Amazon autocomplete before finalizing]**
 - Not used on purpose: competitor names, "bestseller" and other claims, and unrelated terms. All three break KDP keyword policy.
@@ -143,6 +146,7 @@ Written independently for this edition. The bracketed items must be checked agai
 | Sitrei Torah Introductions – Tzadok (2025) | PB $24.99 / HC $25.91 (list $29.99) | 4.8 (20) | n/a | Closest comparable to InnerOhr: a serious Torah-Kabbalah author with a series and steady reviews |
 
 **Findings**
+
 1. **Broad "Kabbalah" searches mix Jewish and occult intent** (tarot, astrology, Hermetic Qabalah). Our keywords must always pair Kabbalah with Torah or Jewish qualifiers (Arizal, Chaim Vital, Chazal, mussar, avodas Hashem, Orthodox). Generic "kabbalah" terms alone would bring the wrong clicks.
 2. **Price:** comparable Torah/Kabbalah hardcovers sell for **$25.91–$39.95**. InnerOhr at $29.99 is in the normal range, so price is not the barrier. Visibility and reviews are.
 3. **Reviews:** the comparable titles that sell have 14–26+ reviews. InnerOhr has 1. Collecting reviews (an ARC team, readers from the InnerOhr.com community, Editorial Reviews in Author Central) is the main conversion lever for Stage 2.
@@ -197,6 +201,7 @@ Categories (3): Religion › Judaism › Movements › Orthodox (current) · Rel
 
 ### B5. Pricing
 At $29.99 the royalty is only ≈ $5.20, because of the 499-page print cost. Options:
+
 - **Keep $29.99 until the book has 10 or more reviews.** Conversion matters more than margin at this stage. *(Recommended)*
 - Later, test **$32.99** (royalty ≈ $7.00). A 499-page hardcover at that price still looks good value next to comparable Jewish hardcovers ($30–$40).
 
@@ -205,6 +210,7 @@ At $29.99 the royalty is only ≈ $5.20, because of the 499-page print cost. Opt
 ## PART C — Implementation
 After the client approves everything (cover included), we can upload all of it to KDP for him; we would need access only at that final stage. If he prefers to keep his credentials private, he can follow the steps below himself.
 **Shaarei Kedushah (unpublished draft in KDP):**
+
 1. KDP › Bookshelf › title › *Edit hardcover details*.
 2. Enter the title, subtitle, series and contributors exactly as approved (A3).
 3. Paste the approved HTML description into the Description box (A7).
@@ -218,6 +224,7 @@ After the client approves everything (cover included), we can upload all of it t
 ---
 
 ## Open items / needed from client
+
 1. Introduction + table of contents (+ 1–2 sample chapters) of **Shaarei Kedushah**: which parts/gates are included, and are there notes, a glossary, or an introduction by the editor?
 2. Contributor roles (translator / editor / author of the introduction) and series name/numbering.
 3. Is the cover subtitle final? (It must match the metadata.)
