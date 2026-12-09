@@ -126,7 +126,8 @@ Written independently for this edition. The bracketed items must be checked agai
 | Reviews | 1 review (5.0★) | Main conversion weakness. Use ARC/review outreach in Stage 2 (Editorial Reviews in Author Central) |
 | Description | Strong content. A formatting bug: the bullet list runs straight into "Rather than presenting…" with no paragraph break | Fix the HTML (B3) |
 | Price | $29.99; print cost ≈ $12.79 (499 pp.) → royalty ≈ $5.20 | See B5 |
-| Title | Long title with good terms (Torah, Kabbalistic, Chazal, Zohar). "Guide" signals a practical book | Do not change it (changing a live title creates a new edition) |
+| Title | Long title with good terms (Torah, Kabbalistic, Chazal, Zohar). "Guide" signals a practical book | Do not change it. On a published hardcover KDP locks the title and subtitle; changing them requires a new edition with a new ISBN, and reviews may not carry over **[VERIFY in KDP Help]** |
+| "InnerOhr" autocorrected to "Inner Hour" | Amazon treats InnerOhr as a misspelling because few listings contain it. The colon makes no difference: Amazon ignores punctuation when it matches search terms | Add the split form "inner ohr" to the keywords (field 7). Keep the brand the same everywhere (series name, cover, Author Central, InnerOhr.com). As sales and clicks build, Amazon learns the term |
 | Author Central | Not confirmed | Stage 2 |
 | Cross-link with Shaarei Kedushah | None yet | Series + A+ cross-promotion (Stage 2) |
 
@@ -195,7 +196,7 @@ Audience: observant and returning Jews looking for real growth in avodas Hashem,
 | 4 | `dveikus deveikut yiras shamayim yirat` |
 | 5 | `shalom bayis marriage speech shmiras halashon` |
 | 6 | `arizal rabbi chaim vital teachings english` |
-| 7 | `jewish books for men gift orthodox` |
+| 7 | `inner ohr series jewish gift for men orthodox` |
 
 Categories (3): Religion › Judaism › Movements › Orthodox (current) · Religion › Judaism › Kabbalah & Mysticism · Religion › Judaism › Theology **or** Self-Help › Spiritual **[VERIFY competition levels]**.
 
