@@ -36,12 +36,14 @@ Sources used: the client's materials package (cover artwork, introductory pages 
 
 | Edition | Format / price | Overlap with the Levitz Edition | Threat level |
 |---|---|---|---|
-| **J. M. Wiserman — Ancient Gate Press** (Oct 2026) · HC B0HNVYJK9S · PB B0HNTWQ66W · Kindle B0HNN8RL83 | 6×9 · HC **$26.99** · PB $18.99 · Kindle $12.99 | Hebrew–English, vocalized, 900+ footnotes, comparison with the 1865 Aleppo edition, glossary, 22 gates, note on Part Four | **High**: direct competitor |
+| **J. M. Wiserman — Ancient Gate Press** (21 Oct 2026) · HC B0HNVYJK9S · PB B0HNTWQ66W · Kindle B0HNN8RL83. Amazon title: *Shaarei Kedusha - The Gates of Holiness: Disciple of the Arizal*; byline: Rabbi Chaim Vital (Author), Jonathan M. Wiserman (Translator); category: Judaism › Sacred Writings | 6×9 · 272 pp. · HC **$26.99** (about $30 in mid-November, then lowered) · PB $18.99 · Kindle $12.99 | Hebrew–English, vocalized, 900+ footnotes, comparison with the 1865 Aleppo edition, glossary, 22 gates, note on Part Four | **High**: direct competitor |
 | **I. H. Aboudi** (Jan 2026) · HC 979-8295521720 · PB 979-8295521676 | HC 332 pp. | Kabbalah and mysticism positioning; bilingual status unverified | Medium (broad Kabbalah searches) |
 | **R. A. Samekhov** (2026) · HC 979-8258255716 | HC 134 pp. | Traditional Torah positioning, Siddur HaArizal series; bilingual status unverified | Medium |
 | **Markel / Oullette** (2026) | unknown | Reuses the earlier Markel translation | Low–medium **[VERIFY ASIN]** |
 | **Markel / Neirot Foundation** (2022) | PB ~$35 | English translation; also free on Sefaria | Medium (established; free alternative) |
 | **Y. Sebag** translation | PB | English only; free online on dafyomi.co.il | Low–medium |
+
+**Wiserman's Amazon listing (checked 10 Dec):** the translator appears only as *(Translator)*, and the book is listed in a single category, Sacred Writings. The page count is 272 against our 316, on a smaller 6×9 trim. With the configuration in A4, Rabbi Levitz appears as *Author* as well, which gives the Levitz Edition a more authoritative byline.
 
 **What this means.** The client is right that bilingual layout, nekudot, footnotes, historical sources, a glossary and a hardcover are no longer enough on their own: Wiserman offers most of them at $26.99. The Levitz Edition should compete on **how the text is learned**, not on having a bilingual layout:
 
@@ -112,14 +114,14 @@ Option to test after launch: one field in Hebrew script (`שערי קדושה ח
 Alternative for category 3: *Religion › Judaism › Theology*, if it has less competition. **[VERIFY with a screenshot of the KDP category picker, and the BSR of the #1 and #20 books in each category]**
 
 ### A7. Pricing
-**Print cost.** At 316 pages the estimated KDP hardcover print cost is about **$10.60–$12.40** per copy. 7×10 may fall in KDP's large-trim tier, which costs more. **[VERIFY: enter 316 pp. and 7×10 in the KDP pricing calculator]** Royalty = 60% × list price − print cost.
+**Print cost (KDP calculator, 316 pp., 7×10, B&W hardcover): $11.02 per copy (US/CA); £7.94 (UK).** Royalty = 60% × list price − $11.02. KDP minimum list price: $18.37.
 
-| List price | Royalty per copy (est.) | Positioning |
+| List price | Royalty per copy | Positioning |
 |---|---|---|
-| $26.00 (launch) | ~$3.20–$5.00 | Just under Wiserman's HC ($26.99) |
-| $29.99 | ~$5.60–$7.40 | Middle of the range |
-| **$32.99 (regular)** | **~$7.40–$9.20** | **Recommended** |
-| $34.99 | ~$8.60–$10.40 | Upper range |
+| $26.00 (launch) | $4.58 | Just under Wiserman's HC ($26.99) |
+| $29.99 | $6.97 | Middle of the range |
+| **$32.99 (regular)** | **$8.77** | **Recommended** |
+| $34.99 | $9.97 | Upper range |
 
 **Recommendation.**
 
