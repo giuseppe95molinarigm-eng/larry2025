@@ -1,11 +1,18 @@
 # Amazon SEO Optimization & Market Research — Stage 1 Report
 
-**Prepared for:** Rabbi Yechezkel Levitz, InnerOhr · **Prepared by:** Elite Publishing · **Date:** 12 December 2026
+**Prepared for:** Rabbi Yechezkel Levitz, InnerOhr · **Prepared by:** Elite Publishing · **Date:** 12 December 2026 · Final version, including your review of 11 December
 
 **Books covered:**
 
 1. *Shaarei Kedushah — Gates of Holiness: The Levitz Edition* (forthcoming hardcover, 7 × 10 in, 316 pp., ISBN 979-8-9948449-1-5)
 2. *InnerOhr: Awakening* (published hardcover, 6 × 9 in, 499 pp., ISBN 979-8994844908, ASIN B0GWHYG79Y)
+
+## Approval status
+
+| Book | Status |
+|---|---|
+| Shaarei Kedushah | **Fully approved** (11 Dec). Ready for the KDP setup, kept unpublished until your final authorization |
+| InnerOhr: Awakening | Approved. The two points you asked us to revisit, competitive research and keyword strategy, are completed in sections 2.2 and 2.4 of this final version |
 
 ## Summary of recommendations
 
@@ -200,6 +207,23 @@ About 2,200 characters (the KDP limit is 4,000). Your requested enhancements are
 | Kabbalistic Tarot, D. Krafchow | PB $14.06 | 166 | #227,228 |
 | Tikunei Zohar in English Hebrew (2026) | PB $14.00 | 1 | #680,554 |
 
+**Titles closest to Awakening's readership** (Mussar, Jewish spiritual growth, Torah-based character work; data from the Amazon Best Sellers lists for Jewish Life and Theology, 11 Dec 2026)
+
+| Title | Format / price | Reviews | BSR | Why it is relevant |
+|---|---|---|---|---|
+| *Everyday Holiness: The Jewish Spiritual Path of Mussar*, A. Morinis | PB $14.17 | 538 | #67,024 | The closest match to Awakening's subject: middot and inner work, practical and Torah-based |
+| *The Amen Effect*, S. Brous | HC $12.95 | 390 | #54,314 | Jewish wisdom applied to emotional and relational life |
+| *The Jewish Book of Why*, A. Kolatch | PB $10.91 | 426 | #52,037 | Shows strong demand for accessible Jewish practice books |
+| *To Be a Jew*, H. Donin | Kindle (from $1.99) | 683 | #40,123 (Kindle) | An established guide to observant practice, the core of the "Jewish Life" readership |
+| *Sitrei Torah Introductions*, A. Tzadok | PB $24.99 / HC $25.91 | 20 | — | A Torah-Kabbalah author building a series |
+| *A Concise Guide to the Torah*, A. Steinsaltz | HC $39.95 | 20 | #516,774 (Kindle) | Price reference for an authoritative hardcover |
+
+**What these titles show**
+
+1. **A Torah-based growth book can sell steadily.** *Everyday Holiness* holds a BSR in the tens of thousands with Mussar content close to Awakening's. The difference is visibility and reviews, not the subject.
+2. **Awakening's distinct position** sits between practical Mussar (Morinis) and authentic Kabbalah sources: inner work grounded in Chazal, the Zohar and the Arizal. No title in these lists combines both. That is the angle for the keywords and the A+ Content, and it separates the book from general Kabbalah titles and conventional self-help.
+3. **Reviews decide conversion.** The comparable titles have 20 to 680 reviews. A review plan is the first priority of Stage 2.
+
 **Findings**
 
 1. The book ranks first for its own subtitle phrase, but buyers do not search that phrase. Visibility depends on the keywords.
@@ -238,17 +262,23 @@ Every statement is taken from the current listing. The HTML structure is fixed, 
 <p><i>Volume I of the InnerOhr Series. For teachings, shiurim, and future volumes, visit InnerOhr.com.</i></p>
 </div>
 
-## 2.4 Backend keywords (replacing the current set)
+## 2.4 Backend keywords (final, replacing the current set)
 
-| # | Proposed field | Reason |
+As you asked, the set now covers both Ashkenazi and Sephardi spellings and adds a targeted phrase for authentic Jewish Kabbalah, while keeping the Arizal and Rabbi Chaim Vital. On Amazon, each spelling variant only needs to appear once across the seven fields, and words already indexed through the title, subtitle and series are not repeated. That leaves room for both spellings without wasting space.
+
+| # | Keyword field | Coverage |
 |---|---|---|
-| 1 | inner ohr ohr pnimi or penimi book | New: addresses the "Inner Hour" autocorrection and the transliterations of אור פנימי |
-| 2 | jewish spiritual growth self improvement | Merges two current fields |
-| 3 | avodas hashem avodat hashem yiras shamayim | Both spellings |
-| 4 | middos mussar tikkun hanefesh character | Replaces "tikkun soul correction Judaism" |
-| 5 | dveikus deveikut emotional healing judaism | Emotional repair, covered in the chapters |
-| 6 | shalom bayis marriage speech shmiras halashon | The relationship and speech chapters |
-| 7 | arizal rabbi chaim vital teachings in english | Replaces "practical Kabbalah teachings" and connects with Shaarei Kedushah buyers |
+| 1 | inner ohr ohr pnimi or penimi book | Brand: the "Inner Hour" autocorrection and transliterations of אור פנימי |
+| 2 | jewish spiritual growth self improvement | Torah-based spiritual growth (the most common search phrasing) |
+| 3 | avodas hashem avodat yiras yirat shamayim | avodas/avodat Hashem · yiras/yirat Shamayim |
+| 4 | middos middot mussar tikkun hanefesh | middos/middot · mussar · tikkun hanefesh |
+| 5 | dveikus deveikut emotional healing judaism | dveikus/deveikut · emotional repair |
+| 6 | shalom bayis bayit shmiras shemirat halashon | shalom bayis/bayit · shmiras/shemirat halashon |
+| 7 | authentic jewish kabbalah arizal chaim vital | Traditional Jewish Kabbalah, plus the Arizal and Rabbi Chaim Vital |
+
+Field 7 pairs "Kabbalah" with "authentic" and "Jewish", and the title already contains "Torah-Kabbalistic". The book can therefore be found through traditional Kabbalah searches without competing for tarot, astrology or Hermetic Qabalah traffic, which does not convert for this book.
+
+**Search-demand tracking.** Amazon does not publish keyword volumes. We will record Amazon autocomplete suggestions and Google Trends comparisons for each spelling pair (middos/middot, yiras/yirat, bayis/bayit, shmiras/shemirat) as part of the baseline. If one spelling clearly has no demand, its slot will be reassigned at the first keyword review.
 
 ## 2.5 Categories
 
@@ -275,6 +305,18 @@ Self-Help › Spiritual was considered and rejected, because its top titles rank
 
 Keep $29.99 until the book has about 10 reviews. Conversion matters more than margin at this stage. After that, a test at $32.99 is reasonable.
 
+## 2.8 Before-and-after measurement plan
+
+Baseline recorded before the changes go live, then measured again 30 and 60 days after implementation:
+
+- Best Sellers Rank: overall, and in each of the three categories.
+- Reviews and rating.
+- Search position for the brand terms: *InnerOhr*, *InnerOhr Awakening*, *Inner Ohr*, *Ohr Pnimi*, and whether Amazon still suggests "Inner Hour".
+- Search position for core terms: for example *jewish spiritual growth*, *mussar*, *middos*, *avodas Hashem*, *authentic jewish kabbalah*, *chaim vital*.
+- Amazon autocomplete and Google Trends observations for the spelling pairs.
+
+The same measurements apply to Shaarei Kedushah from its publication date, with *Shaarei Kedusha* and its spelling variants as the brand terms.
+
 # PART 3 — IMPLEMENTATION AND NEXT STEPS
 
 **Shaarei Kedushah (unpublished draft):**
@@ -291,10 +333,13 @@ Keep $29.99 until the book has about 10 reviews. Conversion matters more than ma
 
 As agreed, we can enter everything in KDP for you once you approve it, or you can follow the steps above yourself.
 
-**Stage 2 (next phase):**
+**Stage 2 (next phase), as in our original agreement:**
 
-- Author Central: one unified author page, biography and editorial reviews.
-- A+ Content for both books: interior page showcase, comparison chart and cross-promotion.
-- A review plan for both titles, the main lever for conversion.
-- Desktop and mobile checks.
-- The before/after report.
+- Four A+ Content modules per book (eight in total), including comparison charts.
+- A unified Author Central profile and author presentation.
+- Cross-promotion between the two books.
+- Editable design files and templates.
+- Desktop and mobile verification.
+- Submission, any necessary corrections, and checks until approval.
+- An organic growth and review strategy.
+- The complete before-and-after report (section 2.8).
