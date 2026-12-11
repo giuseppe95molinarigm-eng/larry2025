@@ -12,7 +12,7 @@
 | Book | Status |
 |---|---|
 | Shaarei Kedushah | **Fully approved** (11 Dec). Ready for the KDP setup, kept unpublished until your final authorization |
-| InnerOhr: Awakening | Approved. The two points you asked us to revisit, competitive research and keyword strategy, are completed in sections 2.2 and 2.4 of this final version |
+| InnerOhr: Awakening | Approved. The two points you asked us to revisit, competitive research and keyword strategy, are completed in sections 2.2 and 2.5 of this final version |
 
 ## Summary of recommendations
 
@@ -20,11 +20,11 @@
 |---|---|---|
 | Positioning | A study edition for learning from the original Hebrew, built around the phrase-by-phrase method | A Torah-based guide to inner growth; the practical companion to the classical source |
 | Author setup | Rabbi Chaim Vital (Author); Rabbi Yechezkel Levitz (Author, Translator) | Unchanged (locked after publication); one unified Author Central page in Stage 2 |
-| Keywords | 7 new fields (section 1.5) | 7 fields replacing the current set (section 2.4) |
+| Keywords | 7 new fields (section 1.5) | 7 fields replacing the current set (section 2.5) |
 | Categories | Kabbalah & Mysticism · Sacred Writings · Theology | Kabbalah & Mysticism · Jewish Life · Theology (replaces Hasidism) |
 | Price | $26.00 introductory (4–6 weeks), then $32.99 | Keep $29.99 until about 10 reviews |
-| Description | New (section 1.7), approved with your enhancements | Rewritten, with the formatting fixed (section 2.3) |
-| Cover | Approved wording kept unchanged | New cover approved commercially (section 2.6) |
+| Description | New (section 1.8), approved with your enhancements | Rewritten, with the formatting fixed (section 2.4) |
+| Cover | Approved wording kept unchanged | New cover approved commercially (section 2.7) |
 
 All claims in the proposed descriptions come from the materials you supplied or from the current listing. Competitor titles were used only for benchmarking. All copy was written independently.
 
@@ -230,7 +230,20 @@ About 2,200 characters (the KDP limit is 4,000). Your requested enhancements are
 2. "Kabbalah" searches mix Jewish readers with tarot, astrology and Hermetic Qabalah readers, so the keywords must always pair Kabbalah with Torah qualifiers.
 3. Price is not the barrier: comparable Torah hardcovers sell for $25.91–$39.95. Reviews and visibility are.
 
-## 2.3 Description (rewritten)
+## 2.3 Market positioning and target readers
+
+**Positioning.** *Awakening* is a Torah-based guide to inner growth: emotional repair, middos, speech, relationships, livelihood and dveikus. It is rooted in Chazal, the Zohar and the Kabbalah of the Arizal as transmitted by Rabbi Chaim Vital. It sits between practical Mussar books and classical Kabbalah sources. It is neither theoretical Kabbalah nor conventional self-help.
+
+**Link with Shaarei Kedushah.** *Awakening* offers guided inner work, and *Shaarei Kedushah* is a classical source from the same tradition, by the same transmitter. Readers of one are natural buyers of the other. This connection drives the shared categories (Kabbalah & Mysticism, Theology), keyword field 7 and the cross-promotion planned for Stage 2.
+
+**Target readers**
+
+- **Primary:** observant and returning Jews looking for real growth in avodas Hashem, middos and yiras Shamayim.
+- **Primary:** readers of Mussar and Jewish self-improvement who want authentic Torah sources rather than "pop Kabbalah".
+- **Secondary:** couples and individuals working on shalom bayis, speech and emotional patterns; teachers and mentors looking for structured material.
+- **Not targeted:** occult and Hermetic Qabalah readers, and general secular self-help buyers.
+
+## 2.4 Description (rewritten)
 
 Every statement is taken from the current listing. The HTML structure is fixed, and the Ashkenazi transliteration (*avodas*, *yiras*, *dveikus*, *middos*) is used throughout, matching the new back cover. If you prefer Sephardi forms, we will switch them; the keywords cover both spellings.
 
@@ -262,7 +275,7 @@ Every statement is taken from the current listing. The HTML structure is fixed, 
 <p><i>Volume I of the InnerOhr Series. For teachings, shiurim, and future volumes, visit InnerOhr.com.</i></p>
 </div>
 
-## 2.4 Backend keywords (final, replacing the current set)
+## 2.5 Backend keywords (final, replacing the current set)
 
 As you asked, the set now covers both Ashkenazi and Sephardi spellings and adds a targeted phrase for authentic Jewish Kabbalah, while keeping the Arizal and Rabbi Chaim Vital. On Amazon, each spelling variant only needs to appear once across the seven fields, and words already indexed through the title, subtitle and series are not repeated. That leaves room for both spellings without wasting space.
 
@@ -280,7 +293,7 @@ Field 7 pairs "Kabbalah" with "authentic" and "Jewish", and the title already co
 
 **Search-demand tracking.** Amazon does not publish keyword volumes. We will record Amazon autocomplete suggestions and Google Trends comparisons for each spelling pair (middos/middot, yiras/yirat, bayis/bayit, shmiras/shemirat) as part of the baseline. If one spelling clearly has no demand, its slot will be reassigned at the first keyword review.
 
-## 2.5 Categories
+## 2.6 Categories
 
 | # | Current | Proposed |
 |---|---|---|
@@ -290,7 +303,7 @@ Field 7 pairs "Kabbalah" with "authentic" and "Jewish", and the title already co
 
 Self-Help › Spiritual was considered and rejected, because its top titles rank within the top 2,500 of all books (see 1.6).
 
-## 2.6 New cover, title and the "Inner Hour" issue
+## 2.7 New cover, title and the "Inner Hour" issue
 
 - **New cover:** approved from a commercial point of view. AWAKENING now reads clearly at thumbnail size, which is how most buyers first see a book, and אור פנימי with the InnerOhr name keeps the brand recognizable.
 - **Colon:** removing it from the cover is fine, because Amazon ignores punctuation when it compares the cover with the metadata. The KDP title, ISBN, listing and reviews stay unchanged.
@@ -301,11 +314,11 @@ Self-Help › Spiritual was considered and rejected, because its top titles rank
   - above all, direct links to amazon.com/dp/B0GWHYG79Y from InnerOhr.com, shiurim and emails. Every visit through a link, and every sale from a search for "innerohr", teaches Amazon that it is a real term.
 - **Timing:** upload the new cover together with the new keywords, categories and description, so the results can be measured from one date.
 
-## 2.7 Pricing
+## 2.8 Pricing
 
 Keep $29.99 until the book has about 10 reviews. Conversion matters more than margin at this stage. After that, a test at $32.99 is reasonable.
 
-## 2.8 Before-and-after measurement plan
+## 2.9 Before-and-after measurement plan
 
 Baseline recorded before the changes go live, then measured again 30 and 60 days after implementation:
 
@@ -329,7 +342,18 @@ The same measurements apply to Shaarei Kedushah from its publication date, with 
 6. In the Pricing tab, set $26.00 and the international prices.
 7. Save as a draft. The book is published only on your final approval.
 
-**InnerOhr: Awakening (live):** upload the new cover, replace the description and keywords, and update the categories, all in one session, then *Save and Publish*. Changes usually go live within 24–72 hours, and the book stays on sale during the review.
+**InnerOhr: Awakening (live listing):**
+
+1. Before any change, record the baseline (section 2.9). We will do this together.
+2. In KDP, open Bookshelf and choose *Edit hardcover details* for InnerOhr: Awakening.
+3. Leave the title, subtitle, author and series fields unchanged. They are locked, and changing them is not needed.
+4. Replace the description with the HTML from the separate file (section 2.4).
+5. Replace all seven keyword fields with the set in section 2.5.
+6. In *Categories*, remove Hasidism and add Judaism › Theology. Keep Kabbalah & Mysticism and Jewish Life.
+7. In *Hardcover content*, upload the new full-wrap cover PDF and run the previewer. If KDP flags the "Rabbi" byline, remove it from the cover and upload again.
+8. Leave the price at $29.99 (section 2.8).
+9. Click *Publish your hardcover*. The book stays on sale during Amazon's review, and the changes usually appear within 24–72 hours.
+10. After 72 hours, check the live page on desktop and mobile: cover, description formatting and categories.
 
 As agreed, we can enter everything in KDP for you once you approve it, or you can follow the steps above yourself.
 
@@ -342,4 +366,48 @@ As agreed, we can enter everything in KDP for you once you approve it, or you ca
 - Desktop and mobile verification.
 - Submission, any necessary corrections, and checks until approval.
 - An organic growth and review strategy.
-- The complete before-and-after report (section 2.8).
+- The complete before-and-after report (section 2.9).
+
+# APPENDIX A — METADATA SHEETS (COPY-READY)
+
+**Shaarei Kedushah — The Levitz Edition**
+
+| Field | Value |
+|---|---|
+| Title | Shaarei Kedushah |
+| Subtitle | Gates of Holiness: Vocalized Hebrew with Phrase-by-Phrase English Translation — The Levitz Edition |
+| Author | Rabbi Chaim Vital |
+| Contributors | Rabbi Yechezkel Levitz (Author); Rabbi Yechezkel Levitz (Translator) |
+| Publisher / ISBN | InnerOhr / 979-8-9948449-1-5 |
+| Format | Hardcover, 7 × 10 in, 316 pp., black and white |
+| Keywords | shaarei kedusha sharei kedusha shaare kedusha · arizal lurianic kabbalah ruach hakodesh prophecy · classical mussar middot teshuvah tzaddik chassid · bilingual sefer with nekudot vowels seforim · jewish study edition yeshiva kollel chavruta · nefesh ruach neshamah jewish soul yichudim · jewish character refinement torah ethics growth |
+| Categories | Judaism › Kabbalah & Mysticism · Judaism › Sacred Writings · Judaism › Theology |
+| Price | $26.00 introductory (4–6 weeks), then $32.99 · UK £25.99 · EU €29.99 · CA $44.99 · AU $49.99 (regular) |
+| Description | File: Shaarei_Kedushah_Description_KDP.txt |
+
+**InnerOhr: Awakening**
+
+| Field | Value |
+|---|---|
+| Title / subtitle / author / series | Unchanged |
+| Keywords | inner ohr ohr pnimi or penimi book · jewish spiritual growth self improvement · avodas hashem avodat yiras yirat shamayim · middos middot mussar tikkun hanefesh · dveikus deveikut emotional healing judaism · shalom bayis bayit shmiras shemirat halashon · authentic jewish kabbalah arizal chaim vital |
+| Categories | Judaism › Kabbalah & Mysticism · Judaism › Jewish Life · Judaism › Theology |
+| Price | $29.99 (test $32.99 after about 10 reviews) |
+| Cover | New full-wrap design (approved) |
+| Description | File: InnerOhr_Awakening_Description_KDP.txt |
+
+# APPENDIX B — RESEARCH SOURCES AND MATERIALS
+
+| Source | Date | Used for |
+|---|---|---|
+| Your materials: cover artwork, introductory pages and contents, sample (Part I, Gate I), Competitive Landscape Report, Master Presentation V6, Publication Details brief | 9–10 Dec 2026 | Feature verification, positioning, description |
+| Your review documents of 10 and 11 December 2026 | 10–11 Dec 2026 | Revisions and approvals |
+| Amazon search "Torah-Kabbalistic Guide" (Books, US; 315 results) | 9 Dec 2026 | Competitor set, BSR, prices, reviews (2.2) |
+| Amazon listing of the Wiserman hardcover (B0HNVYJK9S) | 10 Dec 2026 | Title, byline, category, price history (1.2) |
+| Amazon Best Sellers: Jewish Theology, Jewish Movements, Jewish Life, Spiritual Self-Help | 11 Dec 2026 | Category competition (1.6), comparable titles (2.2) |
+| KDP pricing calculator (hardcover, 7 × 10, 316 pp.) | 10 Dec 2026 | Print cost and royalties (1.7) |
+| Current KDP keywords and categories of InnerOhr: Awakening | 11 Dec 2026 | Listing audit (2.1) |
+| Bibliographic and retailer records (Sefaria, D.A.F., booksellers) | 9 Dec 2026 | Other English editions (1.2) |
+
+Optimized metadata files delivered with this report: Shaarei_Kedushah_Description_KDP.txt and InnerOhr_Awakening_Description_KDP.txt.
+
