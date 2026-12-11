@@ -1,5 +1,5 @@
 # Amazon KDP SEO Optimization & Market Research — Stage 1
-**Client:** larry2025 · **Order:** Fiverr #948453283 · **Status:** DRAFT v0.2 for internal review (Shaarei Kedushah updated with client materials, 10 Dec)
+**Client:** larry2025 · **Order:** Fiverr #948453283 · **Status:** DRAFT v0.3 for internal review (client feedback on Shaarei Kedushah and the InnerOhr data included, 11 Dec)
 
 Books:
 
@@ -99,7 +99,7 @@ Words already in the title, subtitle and author names (Shaarei, Kedushah, Gates,
 | 4 | `bilingual sefer with nekudot vowels seforim` | Format searches (bilingual, nekudot, seforim) |
 | 5 | `jewish study edition yeshiva kollel chavruta` | Study and institutional buyers |
 | 6 | `nefesh ruach neshamah jewish soul yichudim` | Kabbalistic terms covered in the book and its glossary |
-| 7 | `orthodox torah learning books gift for men` | Broad Torah books and gift intent |
+| 7 | `jewish character refinement torah ethics growth` | Character refinement and Torah ethics searches. Replaces the earlier gift field, at the client's request (10 Dec) |
 
 Not used on purpose: competitor names or ASINs (against KDP policy), and "complete" or "all four parts" (inaccurate).
 Option to test after launch: one field in Hebrew script (`שערי קדושה חיים ויטאל`). **[VERIFY with Amazon autocomplete]**
@@ -107,11 +107,12 @@ Option to test after launch: one field in Hebrew script (`שערי קדושה ח
 ### A6. Categories (three at setup)
 | Priority | Category (KDP picker path) | Rationale |
 |---|---|---|
-| 1 | Religion › Judaism › Kabbalah & Mysticism | Exact subject; main category for the Rabbi Chaim Vital audience |
-| 2 | Religion › Judaism › Sacred Writings | A classical primary text in a bilingual study edition |
-| 3 | Religion › Judaism › Movements › Orthodox | Yeshivah and Orthodox readers; the same category as InnerOhr: Awakening, so readers find both books together |
+| 1 | Religion › Judaism › Kabbalah & Mysticism | Exact subject; main category for the Rabbi Chaim Vital audience. Approved |
+| 2 | Religion › Judaism › Sacred Writings | A classical primary text; Wiserman's only category, so this is where buyers compare editions. Approved |
+| 3 | **Religion › Judaism › Theology** (revised) | Matches the content of Parts One to Three: mitzvot and the nefesh, reward and teshuvah, the soul, the worlds and prophecy. *Orthodox* is a movement category full of broad popular titles, and it offers less subject relevance. *Theology* is a subject category that Wiserman does not use, so it gives a separate visibility channel where the book is not shown side by side with its main competitor |
 
-Alternative for category 3: *Religion › Judaism › Theology*, if it has less competition. **[VERIFY with a screenshot of the KDP category picker, and the BSR of the #1 and #20 books in each category]**
+Alternatives considered: *Movements › Orthodox* (relevant to the readership, broader competition); *Jewish Life* (practical, popular titles; better suited to InnerOhr: Awakening); *Movements › Hasidism* (not accurate: the work predates Hasidism).
+**[VERIFY before final delivery]** Screenshots of the Best Sellers pages for Theology and Orthodox, with the BSR of the #1 and #20 books. If Orthodox proves clearly less competitive, we will say so.
 
 ### A7. Pricing
 **Print cost (KDP calculator, 316 pp., 7×10, B&W hardcover): $11.02 per copy (US/CA); £7.94 (UK).** Royalty = 60% × list price − $11.02. KDP minimum list price: $18.37.
@@ -139,10 +140,7 @@ Written independently. Every statement is taken from the client's materials, and
 <p><i>Shaarei Kedushah</i>, the sefer of Rabbeinu Chaim Vital, disciple of the holy Arizal, opens with the effect of mitzvot on the nefesh and the work of refining one's middot, and leads step by step to the discussion of the soul, prophecy and Ruach HaKodesh. <b>The Levitz Edition</b>, with translation and commentary by Rabbi Yechezkel Levitz, lets the English-speaking student learn these teachings directly from the words of Rabbeinu.</p>
 
 <p><b>One passage, learned twice</b></p>
-<ul>
-<li><b>Vocalized Hebrew:</b> each passage appears first in full, with nekudot, so it can be read as a whole.</li>
-<li><b>Phrase-by-phrase English:</b> each Hebrew phrase then appears again in bold, followed directly by its translation on the same page, with no separate column to search.</li>
-</ul>
+<p>Each Hebrew passage is presented in full with nekudot, followed by a phrase-by-phrase English translation in which the original Hebrew phrases are repeated in bold. The reader follows the meaning directly, without searching through separate columns, and stays close to the words of Rabbeinu.</p>
 
 <p><b>Supporting the learning</b></p>
 <ul>
@@ -152,7 +150,9 @@ Written independently. Every statement is taken from the client's materials, and
 <li>An 18-page glossary of key terms (nefesh, ruach, neshamah, middot and more), with references to the relevant parts and gates</li>
 </ul>
 
-<p><b>Inside the sefer:</b> the Author's Introduction; Part One, The Path of Piety and Holiness; Part Two, Reproof, Reward and Teshuvah; Part Three, The Attainment of Ruach HaKodesh; and the historically printed introduction to Part Four.</p>
+<p><b>Inside the sefer:</b> the Author's Introduction and all 22 gates of the three traditionally printed parts: Part One, The Path of Piety and Holiness; Part Two, Reproof, Reward and Teshuvah; and Part Three, The Attainment of Ruach HaKodesh. It also includes the historically printed introduction to Part Four.</p>
+
+<p><b>A sefer for daily learning:</b> a 316-page, 7 × 10-inch hardcover, with a generous page for the two-language layout.</p>
 
 <p>For independent learning, chavruta, yeshivah and kollel study, and for rabbanim preparing a shiur. The edition welcomes readers at different levels of Hebrew, while keeping the original text at the center of the learning.</p>
 
@@ -171,7 +171,9 @@ Notes for the client:
 | Item | Finding | Action |
 |---|---|---|
 | Sales rank | BSR #3,977,245 in Books (9 Dec) | Baseline for the before/after report |
-| Category | Judaism › Movements › Orthodox (from the breadcrumb) | Keep it, and add the Kabbalah/Mysticism category and a Jewish self-improvement category (B4) |
+| Categories (KDP, 11 Dec) | Kabbalah & Mysticism · Jewish Life · Hasidism. Amazon's breadcrumb also shows Movements › Orthodox | See B4 |
+| Keywords (KDP, 11 Dec) | jewish spiritual growth · Kabbalah and mysticism Judaism · Torah personal development · tikkun soul correction Judaism · avodas Hashem spiritual growth · Jewish self improvement · practical Kabbalah teachings | Weak spots: (1) words that are already indexed are repeated ("Torah", "Judaism" three times, "spiritual growth" twice), which wastes space; (2) **"practical Kabbalah"** refers to *Kabbalah Ma'asit* (talismans, amulets) and attracts occult searchers, which does not fit this book; (3) no fields for the "InnerOhr"/"Inner Hour" problem, middos, shalom bayis or speech. Each field uses only 20–35 of its 50 characters. See B4 |
+| Proposed new cover (11 Dec) | AWAKENING is much larger and easy to read as a thumbnail. Keeps the brand (אור פנימי, InnerOhr, Series Volume I). The colon is dropped. Byline: "Rabbi Yechezkel Levitz" | Approve. See B6 |
 | Reviews | 1 review (5.0★) | Main conversion weakness. Use ARC/review outreach in Stage 2 (Editorial Reviews in Author Central) |
 | Description | Strong content. A formatting bug: the bullet list runs straight into "Rather than presenting…" with no paragraph break | Fix the HTML (B3) |
 | Price | $29.99; print cost ≈ $12.79 (499 pp.) → royalty ≈ $5.20 | See B5 |
@@ -236,18 +238,25 @@ Audience: observant and returning Jews looking for real growth in avodas Hashem,
 ```
 **[CLIENT CHOICE]** The current listing spells *yirat Shamayim* and *dveikut* (Sephardi pronunciation) next to *Avodas Hashem* (Ashkenazi). The draft above uses the Ashkenazi forms throughout, which is common with the US Orthodox audience. Ask the client which he prefers and apply it the same way everywhere. The keyword fields cover both spellings.
 
-### B4. Seven backend keyword fields
-| # | Keyword field |
-|---|---|
-| 1 | `jewish self help emotional healing growth` |
-| 2 | `avodas hashem avodat hashem spiritual growth` |
-| 3 | `middos mussar tikkun hanefesh character` |
-| 4 | `dveikus deveikut yiras shamayim yirat` |
-| 5 | `shalom bayis marriage speech shmiras halashon` |
-| 6 | `arizal rabbi chaim vital teachings english` |
-| 7 | `inner ohr series jewish gift for men orthodox` |
+### B4. Seven backend keyword fields (replacing the current set)
+Words already indexed through the title, subtitle, series and author fields (InnerOhr, Awakening, Torah, Kabbalistic, Guide, Chazal, Zohar, Classical, Masters, Series, Levitz) are not repeated.
 
-Categories (3): Religion › Judaism › Movements › Orthodox (current) · Religion › Judaism › Kabbalah & Mysticism · Religion › Judaism › Theology **or** Self-Help › Spiritual **[VERIFY competition levels]**.
+| # | Proposed field | Replaces / why |
+|---|---|---|
+| 1 | `inner ohr ohr pnimi or penimi book` | **New.** Covers the "Inner Hour" autocorrection (split spelling) and transliterations of אור פנימי |
+| 2 | `jewish spiritual growth self improvement` | Merges "Jewish spiritual growth" and "Jewish self improvement" |
+| 3 | `avodas hashem avodat hashem yiras shamayim` | Both spellings, plus yiras Shamayim |
+| 4 | `middos mussar tikkun hanefesh character` | Replaces "tikkun soul correction Judaism" |
+| 5 | `dveikus deveikut emotional healing judaism` | New emotional-repair angle (covered in the chapters) |
+| 6 | `shalom bayis marriage speech shmiras halashon` | New: the relationships and speech chapters |
+| 7 | `arizal rabbi chaim vital teachings in english` | Replaces "practical Kabbalah teachings" (occult intent). Connects to Shaarei Kedushah buyers |
+
+**Categories**
+| # | Current | Proposed | Why |
+|---|---|---|---|
+| 1 | Kabbalah & Mysticism | **Keep** | Core subject; shared with Shaarei Kedushah, so the two books meet in the same category |
+| 2 | Jewish Life | **Keep** | Practical, life-oriented inner growth; a good fit |
+| 3 | Hasidism | **Religion & Spirituality › Spirituality › Personal Growth** **[VERIFY name/availability in the KDP picker]** | The book draws on Chazal, the Zohar and the Arizal, not Hasidic sources, so Hasidism is inaccurate. A personal-growth category reaches the "Struggling to grow spiritually?" reader the description speaks to. Fallback: *Judaism › Theology* |
 
 ### B5. Pricing
 At $29.99 the royalty is only ≈ $5.20, because of the 499-page print cost. Options:
@@ -256,6 +265,14 @@ At $29.99 the royalty is only ≈ $5.20, because of the 499-page print cost. Opt
 - Later, test **$32.99** (royalty ≈ $7.00). A 499-page hardcover at that price still looks good value next to comparable Jewish hardcovers ($30–$40).
 
 ---
+
+### B6. New cover, title and the "Inner Hour" issue
+
+- **New cover: approved commercially.** At thumbnail size (how most buyers first see the book), the old cover was hard to read. AWAKENING now reads at a glance, and the Hebrew אור פנימי with the InnerOhr name keeps the brand.
+- **Dropping the colon on the cover is fine.** Amazon compares the words on the cover with the metadata and ignores punctuation. The KDP title stays "InnerOhr: Awakening" (it cannot be changed), so the ISBN, listing and reviews are not affected.
+- **Byline "Rabbi Yechezkel Levitz" against metadata "Yechezkel Levitz".** An honorific on the cover is normally accepted. If KDP flags a mismatch at upload, remove "Rabbi" from the cover byline. The metadata cannot be changed after publication.
+- **Removing the colon in KDP would not fix "Inner Hour".** Amazon splits search terms into words and ignores punctuation, and the title field is locked anyway. What helps: keyword field 1 (the split "inner ohr" and transliterations); the series name "InnerOhr Series", used the same way everywhere; and above all clicks and sales on searches for "innerohr", which teach Amazon that it is a real term. In practice, InnerOhr.com and shiurim should link straight to the Amazon page (amazon.com/dp/B0GWHYG79Y) rather than telling people to search for it.
+- **Upload timing.** Upload the new cover together with the new keywords, categories and description, so the before/after report can measure the whole change from one date.
 
 ## PART C — Implementation
 After the client approves everything (cover included), we can upload all of it to KDP for him; we would need access only at that final stage. If he prefers to keep his credentials private, he can follow the steps below himself.
@@ -275,9 +292,7 @@ After the client approves everything (cover included), we can upload all of it t
 
 ## Open items / needed from client
 
-1. Approve the Shaarei Kedushah metadata: description (A8), keywords (A5), categories (A6), author configuration (A4) and pricing (A7).
-2. Series: link Shaarei Kedushah to an InnerOhr series, or leave it standalone (recommended)?
-3. Current backend keywords and the 3 categories for *InnerOhr: Awakening*, plus the proposed new cover.
-4. Preferred transliteration for the InnerOhr: Awakening description (its current listing mixes *yirat/dveikut* with *Avodas*).
+1. Final approval of the revised Shaarei Kedushah items: keyword field 7, category 3 (Theology) and the enhanced description.
+2. Approval of the InnerOhr: Awakening recommendations (B3–B6).
 
-**Internal (Elite Publishing), before delivery:** Amazon screenshots of the Wiserman and Aboudi hardcover pages (BSR, reviews, categories); a screenshot of the KDP category picker; check the KDP print cost for 316 pp. at 7×10; check whether KDP accepts duplicate contributor roles.
+**Internal (Elite Publishing), before final delivery (12 Dec):** Best Sellers screenshots for Judaism › Theology, Movements › Orthodox, Jewish Life and Spirituality › Personal Growth (BSR of #1 and #20); BSR of the Wiserman hardcover; check that "Personal Growth" exists in the KDP category picker.

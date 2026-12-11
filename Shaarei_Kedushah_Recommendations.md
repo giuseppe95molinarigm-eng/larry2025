@@ -1,7 +1,7 @@
 # Shaarei Kedushah — The Levitz Edition
 ## Pre-publication Amazon recommendations for your review
 
-**Prepared for:** Rabbi Yechezkel Levitz, InnerOhr · **Prepared by:** Elite Publishing · **Date:** 10 December 2026 · Stage 1, Part 1 of 2 (the full report covering both books follows at delivery)
+**Prepared for:** Rabbi Yechezkel Levitz, InnerOhr · **Prepared by:** Elite Publishing · **Date:** 11 December 2026 (revised after your review of 10 December) · Stage 1, Part 1 of 2 (the full report covering both books follows at delivery)
 
 All recommendations below are based on your materials package and on our Amazon research. Every feature mentioned in the description is documented in the pages you sent.
 
@@ -55,15 +55,17 @@ Words already in the title, subtitle and author names are indexed automatically,
 | 4 | bilingual sefer with nekudot vowels seforim |
 | 5 | jewish study edition yeshiva kollel chavruta |
 | 6 | nefesh ruach neshamah jewish soul yichudim |
-| 7 | orthodox torah learning books gift for men |
+| 7 | jewish character refinement torah ethics growth |
 
-Field 1 captures the alternative spellings readers use. Fields 2–6 match the subjects and terminology of the sefer and its intended learners. Every "Kabbalah" term is paired with a Torah or Jewish qualifier, to avoid the occult and "Hermetic Qabalah" searches that share that word on Amazon.
+Field 1 captures the alternative spellings readers use. Fields 2–7 match the subjects and terminology of the sefer and its intended learners. Every "Kabbalah" term is paired with a Torah or Jewish qualifier, to avoid the occult and "Hermetic Qabalah" searches that share that word on Amazon.
 
 ## 4. Categories
 
 1. Religion › Judaism › Kabbalah & Mysticism
 2. Religion › Judaism › Sacred Writings (where Wiserman is currently listed)
-3. Religion › Judaism › Movements › Orthodox (the same category as InnerOhr: Awakening, which helps readers find both books)
+3. **Religion › Judaism › Theology** (revised)
+
+As you asked, we reassessed the third category. *Theology* matches what the sefer is actually about: mitzvot and the nefesh, reward and teshuvah, the soul, the worlds and prophecy. It is also a category Wiserman does not use, which gives the Levitz Edition its own visibility instead of appearing side by side with its main competitor. *Orthodox* is a movement category that contains many broad popular titles, so the book would be less relevant there and face more competition. *Hasidism* would be inaccurate, since the work predates Hasidism. The two books will still meet in Kabbalah & Mysticism, which InnerOhr: Awakening also uses.
 
 ## 5. Pricing
 
@@ -77,6 +79,7 @@ KDP print cost for 316 pages, 7×10 hardcover: **$11.02** per copy.
 | $34.99 | $9.97 |
 
 **Our recommendation:**
+
 - Keep your **$26.00 introductory price** for the first 4–6 weeks, or until the first reviews arrive. It sits just below Wiserman's hardcover ($26.99) and removes price as an objection at launch.
 - Then move to **$32.99**. Your edition has more pages and a larger format than Wiserman's, plus the commentary layer and the glossary, so a higher price is justified. It stays well within the range of serious Torah hardcovers on Amazon (about $26–$40), and it supports the authority positioning you asked for.
 - Amazon does not show a "was" price for a self-published price change, so we suggest announcing the introductory price on InnerOhr.com and in your shiurim.
@@ -92,10 +95,7 @@ Preview as it will appear on Amazon. The KDP-ready HTML is provided as a separat
 <p><i>Shaarei Kedushah</i>, the sefer of Rabbeinu Chaim Vital, disciple of the holy Arizal, opens with the effect of mitzvot on the nefesh and the work of refining one's middot, and leads step by step to the discussion of the soul, prophecy and Ruach HaKodesh. <b>The Levitz Edition</b>, with translation and commentary by Rabbi Yechezkel Levitz, lets the English-speaking student learn these teachings directly from the words of Rabbeinu.</p>
 
 <p><b>One passage, learned twice</b></p>
-<ul>
-<li><b>Vocalized Hebrew:</b> each passage appears first in full, with nekudot, so it can be read as a whole.</li>
-<li><b>Phrase-by-phrase English:</b> each Hebrew phrase then appears again in bold, followed directly by its translation on the same page, with no separate column to search.</li>
-</ul>
+<p>Each Hebrew passage is presented in full with nekudot, followed by a phrase-by-phrase English translation in which the original Hebrew phrases are repeated in bold. The reader follows the meaning directly, without searching through separate columns, and stays close to the words of Rabbeinu.</p>
 
 <p><b>Supporting the learning</b></p>
 <ul>
@@ -105,7 +105,9 @@ Preview as it will appear on Amazon. The KDP-ready HTML is provided as a separat
 <li>An 18-page glossary of key terms (nefesh, ruach, neshamah, middot and more), with references to the relevant parts and gates</li>
 </ul>
 
-<p><b>Inside the sefer:</b> the Author's Introduction; Part One, The Path of Piety and Holiness; Part Two, Reproof, Reward and Teshuvah; Part Three, The Attainment of Ruach HaKodesh; and the historically printed introduction to Part Four.</p>
+<p><b>Inside the sefer:</b> the Author's Introduction and all 22 gates of the three traditionally printed parts: Part One, The Path of Piety and Holiness; Part Two, Reproof, Reward and Teshuvah; and Part Three, The Attainment of Ruach HaKodesh. It also includes the historically printed introduction to Part Four.</p>
+
+<p><b>A sefer for daily learning:</b> a 316-page, 7 × 10-inch hardcover, with a generous page for the two-language layout.</p>
 
 <p>For independent learning, chavruta, yeshivah and kollel study, and for rabbanim preparing a shiur. The edition welcomes readers at different levels of Hebrew, while keeping the original text at the center of the learning.</p>
 
