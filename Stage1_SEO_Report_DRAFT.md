@@ -165,6 +165,18 @@ Notes for the client:
 - **[CLIENT CHECK]** Is the phrase "disciple of the holy Arizal" acceptable as written? It comes from the Translator's Introduction.
 ---
 
+### A9. Category competition data (Amazon Best Sellers, US, 11 Dec 2026)
+| Category | #1 BSR | Range for #1–#14 (BSR) | Comment |
+|---|---|---|---|
+| Judaism › Theology (node 12597) | #15,733 (*Conversations with My Rabbi*) | ~#14,000 – ~#70,000 | Classic authoritative titles (Heschel, Steinsaltz, Donin). Serious-study audience, a good fit for a sefer |
+| Judaism › Movements (parent of Orthodox) | #13,738 | ~#9,000 – ~#80,000 | Mixed contents (Apocrypha, Enoch, memoirs): weaker subject relevance |
+| Judaism › Jewish Life | #14,210 | ~#14,000 – ~#88,000 | Practical and popular titles, including calendars and children's activity books. Fits InnerOhr: Awakening better than a classical text |
+| Self-Help › Spiritual | **#20** | #20 – ~#2,400 | Mass-market and Christian devotional bestsellers. **Far too competitive** for either book |
+
+Judaism subcategories available on Amazon US: Haggadah, Hasidism, History, Holidays, Jewish, Jewish Life, Kabbalah & Mysticism, Law, Movements (Conservative, Orthodox, Reform), Prayerbooks, Sacred Writings, Sermons, Theology, Women & Judaism.
+
+**Conclusion.** The Jewish subject categories are similar in size (the #1 book sits around BSR 14,000–16,000). Category choice should therefore follow relevance and audience fit, not raw competition. For Shaarei Kedushah that confirms **Theology** as the third category. Self-Help › Spiritual is dropped for InnerOhr: Awakening (see B4).
+
 ## PART B — INNEROHR: AWAKENING (published listing)
 
 ### B1. Audit of the current listing (screenshot, 9 Dec)
@@ -256,7 +268,7 @@ Words already indexed through the title, subtitle, series and author fields (Inn
 |---|---|---|---|
 | 1 | Kabbalah & Mysticism | **Keep** | Core subject; shared with Shaarei Kedushah, so the two books meet in the same category |
 | 2 | Jewish Life | **Keep** | Practical, life-oriented inner growth; a good fit |
-| 3 | Hasidism | **Religion & Spirituality › Spirituality › Personal Growth** **[VERIFY name/availability in the KDP picker]** | The book draws on Chazal, the Zohar and the Arizal, not Hasidic sources, so Hasidism is inaccurate. A personal-growth category reaches the "Struggling to grow spiritually?" reader the description speaks to. Fallback: *Judaism › Theology* |
+| 3 | Hasidism | **Judaism › Theology** | The book draws on Chazal, the Zohar and the Arizal, not Hasidic sources, so Hasidism is inaccurate. *Spirituality › Personal Growth* does not exist on Amazon US. *Self-Help › Spiritual* is far too competitive (#1 at BSR 20; see A9). Theology is a serious-study category shared with Shaarei Kedushah, so the two books appear together in two categories (Kabbalah & Mysticism and Theology) |
 
 ### B5. Pricing
 At $29.99 the royalty is only ≈ $5.20, because of the 499-page print cost. Options:
@@ -295,4 +307,4 @@ After the client approves everything (cover included), we can upload all of it t
 1. Final approval of the revised Shaarei Kedushah items: keyword field 7, category 3 (Theology) and the enhanced description.
 2. Approval of the InnerOhr: Awakening recommendations (B3–B6).
 
-**Internal (Elite Publishing), before final delivery (12 Dec):** Best Sellers screenshots for Judaism › Theology, Movements › Orthodox, Jewish Life and Spirituality › Personal Growth (BSR of #1 and #20); BSR of the Wiserman hardcover; check that "Personal Growth" exists in the KDP category picker.
+**Internal (Elite Publishing), before final delivery (12 Dec):** confirm that "Judaism › Theology" appears in the KDP category picker; BSR of the Wiserman hardcover.
