@@ -1,0 +1,300 @@
+# Amazon SEO Optimization & Market Research — Stage 1 Report
+
+**Prepared for:** Rabbi Yechezkel Levitz, InnerOhr · **Prepared by:** Elite Publishing · **Date:** 12 December 2026
+
+**Books covered:**
+
+1. *Shaarei Kedushah — Gates of Holiness: The Levitz Edition* (forthcoming hardcover, 7 × 10 in, 316 pp., ISBN 979-8-9948449-1-5)
+2. *InnerOhr: Awakening* (published hardcover, 6 × 9 in, 499 pp., ISBN 979-8994844908, ASIN B0GWHYG79Y)
+
+## Summary of recommendations
+
+| | Shaarei Kedushah | InnerOhr: Awakening |
+|---|---|---|
+| Positioning | A study edition for learning from the original Hebrew, built around the phrase-by-phrase method | A Torah-based guide to inner growth; the practical companion to the classical source |
+| Author setup | Rabbi Chaim Vital (Author); Rabbi Yechezkel Levitz (Author, Translator) | Unchanged (locked after publication); one unified Author Central page in Stage 2 |
+| Keywords | 7 new fields (section 1.5) | 7 fields replacing the current set (section 2.4) |
+| Categories | Kabbalah & Mysticism · Sacred Writings · Theology | Kabbalah & Mysticism · Jewish Life · Theology (replaces Hasidism) |
+| Price | $26.00 introductory (4–6 weeks), then $32.99 | Keep $29.99 until about 10 reviews |
+| Description | New (section 1.7), approved with your enhancements | Rewritten, with the formatting fixed (section 2.3) |
+| Cover | Approved wording kept unchanged | New cover approved commercially (section 2.6) |
+
+All claims in the proposed descriptions come from the materials you supplied or from the current listing. Competitor titles were used only for benchmarking. All copy was written independently.
+
+# PART 1 — SHAAREI KEDUSHAH: THE LEVITZ EDITION
+
+## 1.1 What the edition contains (verified in your materials)
+
+| Feature | Source |
+|---|---|
+| Full vocalized Hebrew text (nekudot), each passage presented whole | Translator's Introduction p. 5; Guide p. 6; sample |
+| Phrase-by-phrase translation: each Hebrew phrase repeated in bold, followed directly by its English, with no separate column | Guide p. 6; sample pp. 16–17; Presentation slide 3 |
+| Footnotes: source references, explanations of difficult expressions, alternate readings | Guide p. 6; Presentation slide 4 |
+| Reference to the first printed edition (Kushta, 1734) and the *Hagahot VeChiddushim* of R. Ze'ev Wolf Ashkenazi (Jerusalem, 1926) | Concerning This Edition p. 7; back cover |
+| Original Summary and Commentary at the end of each gate, separate from the translated text | Guide p. 6; Presentation slide 6 |
+| 18-page glossary (pp. 299–316), cross-referenced to parts and gates | Contents; Presentation slide 7 |
+| Author's Introduction and the 22 gates of Parts One to Three | Contents pp. 3–4 |
+| Part Four: the historically printed introduction and the printer's notice (the withheld contents are not included) | p. 7; Presentation slide 8 |
+
+We deliberately avoid claims such as "complete", "first bilingual edition", "unique" or "most accurate", and any reference to approbations or institutional adoption. None of these can be supported from the book itself, and Amazon may challenge superlative claims.
+
+## 1.2 Competitor analysis
+
+| Edition | Identifiers | Format / price | Relevance |
+|---|---|---|---|
+| **J. M. Wiserman, Ancient Gate Press** (21 Oct 2026) | HC B0HNVYJK9S · PB B0HNTWQ66W · Kindle B0HNN8RL83 | 6×9 · 272 pp. · HC $26.99 (about $30 in mid-November) · PB $18.99 · Kindle $12.99 | **Direct competitor.** Hebrew–English, vocalized, 900+ footnotes, Aleppo 1865 comparison, glossary, 22 gates. Amazon title: *Shaarei Kedusha - The Gates of Holiness: Disciple of the Arizal*. Byline: Rabbi Chaim Vital (Author), Jonathan M. Wiserman (Translator). Single category: Judaism › Sacred Writings |
+| I. H. Aboudi (Jan 2026) | HC 979-8295521720 · PB 979-8295521676 | HC 332 pp. | Kabbalah and mysticism positioning; reaches broad Kabbalah searches |
+| A. Samekhov (2026) | HC 979-8258255716 | HC 134 pp. | Traditional Torah and inner avodah positioning |
+| Markel / Oullette (2026) | — | — | Reuses the earlier Markel translation |
+| Markel, Neirot Foundation (2022) | — | PB about $35 | Established English translation, also freely available on Sefaria |
+| Y. Sebag translation | — | PB | English only, also free online |
+
+**Market findings**
+
+1. A bilingual layout, nekudot, footnotes and a glossary are no longer distinctive on their own, because Wiserman offers them at $26.99. The Levitz Edition should compete on **how the text is learned**.
+2. Free English translations exist (Sefaria, dafyomi). The listing has to sell what a free text cannot: the original Hebrew in a learnable format, a commentary layer, and a durable sefer.
+3. Wiserman uses only one category and lists his name only as translator. With our setup (1.4), the Levitz Edition has a stronger byline and reaches two categories Wiserman does not use.
+
+**Distinguishing features to communicate** (all documented):
+
+- **The phrase-by-phrase method:** the full passage first, then each Hebrew phrase in bold with its English, on the same page. This is the clearest visible difference, and we recommend showing a real interior page in A+ Content (Stage 2).
+- **The separate Summary and Commentary** after each gate.
+- **The textual basis:** Kushta 1734 and the *Hagahot VeChiddushim* (Wiserman uses Aleppo 1865). We state this as a fact, not as a comparison.
+- **The 18-page cross-referenced glossary and the 7 × 10 sefer format:** 316 pages, against Wiserman's 272 pages at 6 × 9.
+- **Shiurim planned on InnerOhr.com**, which carry the learning beyond the book.
+
+## 1.3 Target readers
+
+- **Primary:** yeshivah and kollel students, rabbanim and Torah educators, chavruta pairs and learning groups.
+- **Primary:** English-speaking learners who want to engage with the original Hebrew (ba'alei teshuvah, day-school graduates, adults building their lashon hakodesh).
+- **Secondary:** students of classical Mussar and Kabbalah looking for an authentic source, collectors of classical seforim, and gift buyers.
+- **Not targeted:** general occult or "Hermetic Qabalah" readers. Amazon searches for "Kabbalah" mix these audiences with Jewish readers (see 2.2), so every Kabbalah keyword is paired with a Torah or Jewish qualifier.
+
+## 1.4 Title and author configuration (KDP)
+
+| KDP field | Entry |
+|---|---|
+| Title | Shaarei Kedushah |
+| Subtitle | Gates of Holiness: Vocalized Hebrew with Phrase-by-Phrase English Translation — The Levitz Edition |
+| Primary author | Rabbi Chaim Vital |
+| Contributor | Rabbi Yechezkel Levitz — Author |
+| Contributor | Rabbi Yechezkel Levitz — Translator |
+| Publisher | InnerOhr (exactly as registered with the ISBN) |
+| ISBN | 979-8-9948449-1-5 |
+| Series | None (the books are linked through the author page and A+ Content) |
+
+The byline will read *by Rabbi Chaim Vital (Author), Rabbi Yechezkel Levitz (Author, Translator)*. Both names are prominent, Rabbi Chaim Vital remains the original author, and your authorship of the edition is clear.
+
+The honorific does not reduce discoverability, because Amazon matches individual words. Searches for *Vital*, *Chaim Vital*, *Rabbi Chaim Vital*, *Yechezkel Levitz* and *Rabbi Yechezkel Levitz* all match.
+
+If KDP does not accept the same name with two roles, we will consult you before using an alternative, as you asked. Our suggested alternative is a single entry, Rabbi Yechezkel Levitz (Author), with "translation and commentary" stated in the description.
+
+**Unified author identity.** InnerOhr: Awakening is published under "Yechezkel Levitz", and that name cannot be changed. In Stage 2 we will create one Author Central page that claims both books, and ask Amazon to merge the pages if it separates the two spellings.
+
+## 1.5 Backend keywords
+
+Words already in the title, subtitle and author names are indexed automatically and are not repeated. Every field is under the 50-character limit.
+
+| # | Keyword field | Search intent covered |
+|---|---|---|
+| 1 | shaarei kedusha sharei kedusha shaare kedusha | Alternative spellings of the title |
+| 2 | arizal lurianic kabbalah ruach hakodesh prophecy | The Arizal's school; the subject of Part Three |
+| 3 | classical mussar middot teshuvah tzaddik chassid | Mussar; the subjects of Parts One and Two |
+| 4 | bilingual sefer with nekudot vowels seforim | Format searches |
+| 5 | jewish study edition yeshiva kollel chavruta | Study and institutional buyers |
+| 6 | nefesh ruach neshamah jewish soul yichudim | Terms covered in the sefer and its glossary |
+| 7 | jewish character refinement torah ethics growth | Character refinement and Torah ethics (revised at your request) |
+
+Field 7 combines the strongest of your suggested areas: character refinement, Torah ethics and spiritual growth. "Spiritual development" and "traditional Jewish mysticism" are already covered by fields 2, 3 and 6, so adding them would repeat words without new reach. Competitor names and ASINs are not used, because KDP policy prohibits them.
+
+## 1.6 Categories
+
+| # | Category | Rationale |
+|---|---|---|
+| 1 | Religion & Spirituality › Judaism › Kabbalah & Mysticism | Exact subject; shared with InnerOhr: Awakening |
+| 2 | Religion & Spirituality › Judaism › Sacred Writings | Classical primary text; where buyers compare editions (Wiserman's only category) |
+| 3 | Religion & Spirituality › Judaism › Theology | Matches the content (mitzvot and the nefesh, reward and teshuvah, the soul, prophecy). Wiserman is not listed here, which gives the book its own visibility |
+
+**Category research (Amazon US Best Sellers, 11 Dec 2026)**
+
+| Category | BSR of #1 | BSR range of the top 14 | Profile |
+|---|---|---|---|
+| Judaism › Theology | #15,733 | about #14,000 – #70,000 | Authoritative classics (Heschel, Steinsaltz, Donin): a serious-study audience |
+| Judaism › Movements (incl. Orthodox) | #13,738 | about #9,000 – #80,000 | Mixed content (Apocrypha, Enoch, memoirs): weaker subject fit |
+| Judaism › Jewish Life | #14,210 | about #14,000 – #88,000 | Popular and practical titles, calendars, children's books |
+| Self-Help › Spiritual | #20 | #20 – #2,400 | Mass-market and Christian devotional bestsellers: not realistic |
+
+The Jewish subject categories have similar competition: the top book in each sits around BSR 14,000–16,000. The choice should therefore follow relevance and audience. On that basis Theology is the strongest third category, and Movements › Orthodox is the alternative. Hasidism would be inaccurate, because the work predates the Hasidic movement.
+
+## 1.7 Pricing
+
+KDP print cost (KDP calculator, 316 pp., 7 × 10, black and white hardcover): **$11.02 per copy** in the US and Canada, £7.94 in the UK. The KDP minimum list price is $18.37.
+
+| List price | Royalty per copy |
+|---|---|
+| $26.00 (introductory) | $4.58 |
+| $29.99 | $6.97 |
+| **$32.99 (regular)** | **$8.77** |
+| $34.99 | $9.97 |
+
+**Recommendation (approved):**
+
+- Launch at **$26.00** for 4–6 weeks, or until the first reviews. That is just below Wiserman's $26.99.
+- Then move to **$32.99**, which reflects the larger format, the commentary and the glossary, and stays within the market range for serious Torah hardcovers (about $26–$40).
+- For the regular price in other marketplaces: UK £25.99, EU €29.99, CA $44.99, AU $49.99.
+- Amazon does not show a "was" price for a publisher's own price change, so announce the introductory price on InnerOhr.com and in your shiurim.
+
+## 1.8 Book description
+
+About 2,200 characters (the KDP limit is 4,000). Your requested enhancements are included: the method wording, the 22 gates, and the 316-page 7 × 10 format. The ready-to-paste HTML is supplied as a separate file.
+
+<div class="desc">
+<b>Rabbi Chaim Vital's classic of Mussar and Kabbalah, prepared for learning from the original Hebrew.</b>
+
+<p><i>Shaarei Kedushah</i>, the sefer of Rabbeinu Chaim Vital, disciple of the holy Arizal, opens with the effect of mitzvot on the nefesh and the work of refining one's middot, and leads step by step to the discussion of the soul, prophecy and Ruach HaKodesh. <b>The Levitz Edition</b>, with translation and commentary by Rabbi Yechezkel Levitz, lets the English-speaking student learn these teachings directly from the words of Rabbeinu.</p>
+
+<p><b>One passage, learned twice</b></p>
+<p>Each Hebrew passage is presented in full with nekudot, followed by a phrase-by-phrase English translation in which the original Hebrew phrases are repeated in bold. The reader follows the meaning directly, without searching through separate columns, and stays close to the words of Rabbeinu.</p>
+
+<p><b>Supporting the learning</b></p>
+<ul>
+<li>Footnotes with source references, explanations of difficult expressions, and documented alternate readings</li>
+<li>Prepared with reference to the first printed edition (Kushta, 1734) and the <i>Hagahot VeChiddushim</i> of Rabbi Ze'ev Wolf Ashkenazi (Jerusalem, 1926)</li>
+<li>An original Summary and Commentary at the end of each gate, kept separate from the translated text</li>
+<li>An 18-page glossary of key terms (nefesh, ruach, neshamah, middot and more), with references to the relevant parts and gates</li>
+</ul>
+
+<p><b>Inside the sefer:</b> the Author's Introduction and all 22 gates of the three traditionally printed parts: Part One, The Path of Piety and Holiness; Part Two, Reproof, Reward and Teshuvah; and Part Three, The Attainment of Ruach HaKodesh. It also includes the historically printed introduction to Part Four.</p>
+
+<p><b>A sefer for daily learning:</b> a 316-page, 7 × 10-inch hardcover, with a generous page for the two-language layout.</p>
+
+<p>For independent learning, chavruta, yeshivah and kollel study, and for rabbanim preparing a shiur. The edition welcomes readers at different levels of Hebrew, while keeping the original text at the center of the learning.</p>
+
+<p><i>Published by InnerOhr. Shiurim on Shaarei Kedushah are planned at InnerOhr.com.</i></p>
+</div>
+
+# PART 2 — INNEROHR: AWAKENING
+
+## 2.1 Current listing audit (before optimization)
+
+| Item | Current state | Finding |
+|---|---|---|
+| Best Sellers Rank | #3,977,245 in Books (9 Dec 2026) | Baseline for the before/after comparison |
+| Reviews | 1 (5.0★) | Comparable titles that sell have 14–26+ reviews. This is the main conversion barrier |
+| Keywords | jewish spiritual growth · Kabbalah and mysticism Judaism · Torah personal development · tikkun soul correction Judaism · avodas Hashem spiritual growth · Jewish self improvement · practical Kabbalah teachings | Repeats words that are already indexed ("Judaism" three times, "spiritual growth" twice, "Torah"). Each field uses only 20–35 of its 50 characters. "Practical Kabbalah" refers to *Kabbalah Ma'asit* (amulets, talismans) and attracts occult searchers. Nothing addresses the "Inner Hour" issue, middos, speech or shalom bayis |
+| Categories | Kabbalah & Mysticism · Jewish Life · Hasidism | Hasidism does not fit, because the book draws on Chazal, the Zohar and the Arizal |
+| Description | Strong content | A formatting error runs the bullet list into the next paragraph. The transliteration mixes styles (*yirat*, *dveikut* / *Avodas*) |
+| Title | InnerOhr: Awakening — A Torah-Kabbalistic Guide… | Good terms; locked after publication |
+| Price | $29.99 | Within the market range; royalty about $5 per copy, because of the 499-page print cost |
+
+## 2.2 Search and competitor findings (query "Torah-Kabbalistic Guide", 9 Dec 2026)
+
+| Title | Format / price | Reviews | BSR |
+|---|---|---|---|
+| InnerOhr: Awakening | HC $29.99 | 1 | #3,977,245 |
+| The Torah (Annotated Edition), J. Halev | PB $24.99 | 26 | #151,295 |
+| A Concise Guide to the Torah, A. Steinsaltz | HC $39.95 | 20 | #516,774 (Kindle) |
+| Sitrei Torah Introductions, A. Tzadok | PB $24.99 / HC $25.91 | 20 | — |
+| The Aura of Torah, L. Tabick | PB $34.95 | 14 | #1,718,709 |
+| Kabbalah: Ultimate Guide for Beginners, M. Silva | PB $13.69 | 326 | #109,962 |
+| Kabbalistic Tarot, D. Krafchow | PB $14.06 | 166 | #227,228 |
+| Tikunei Zohar in English Hebrew (2026) | PB $14.00 | 1 | #680,554 |
+
+**Findings**
+
+1. The book ranks first for its own subtitle phrase, but buyers do not search that phrase. Visibility depends on the keywords.
+2. "Kabbalah" searches mix Jewish readers with tarot, astrology and Hermetic Qabalah readers, so the keywords must always pair Kabbalah with Torah qualifiers.
+3. Price is not the barrier: comparable Torah hardcovers sell for $25.91–$39.95. Reviews and visibility are.
+
+## 2.3 Description (rewritten)
+
+Every statement is taken from the current listing. The HTML structure is fixed, and the Ashkenazi transliteration (*avodas*, *yiras*, *dveikus*, *middos*) is used throughout, matching the new back cover. If you prefer Sephardi forms, we will switch them; the keywords cover both spellings.
+
+<div class="desc">
+<b>Feeling stuck in your spiritual growth? Overwhelmed, distant, or unsure where to begin?</b>
+
+<p><b>InnerOhr: Awakening</b> is a Torah-based guide to inner repair, emotional clarity, and real spiritual growth. It draws on the teachings of Chazal, the Zohar, and the Kabbalah of the Arizal as transmitted by Rabbi Chaim Vital.</p>
+
+<p>This is not theoretical Kabbalah, and it offers no shortcuts. Through lived narrative, Torah teaching, and carefully structured inner work, it shows how authentic Torah wisdom speaks to fear, emotional burden, relationships, speech, and personal transformation, and lays out a steady path of inner alignment and <b>yiras Shamayim</b>.</p>
+
+<p><b>Twelve chapters guide you step by step through:</b></p>
+<ul>
+<li>Awareness and breath, identity, and middos</li>
+<li>Speech and restraint, marriage and relationships</li>
+<li>Emotional repair, livelihood, and spiritual blockage</li>
+<li>Protection, tikkun, and the gradual cultivation of <b>dveikus</b> in everyday life</li>
+</ul>
+
+<p><b>You will learn how to:</b></p>
+<ul>
+<li>Understand recurring struggles through the lens of tikkun</li>
+<li>Repair patterns in speech, relationships, and emotional response</li>
+<li>Respond to inner triggers with clarity instead of reaction</li>
+<li>Grow in avodas Hashem through steadiness, humility, and daily practice</li>
+</ul>
+
+<p>Real growth, this book teaches, begins with honesty, restraint, and the willingness to seek guidance. It is measured not by moments of elevation but by what settles over time: softer reactions, guarded speech, restored trust, and a quieter heart.</p>
+
+<p><i>Volume I of the InnerOhr Series. For teachings, shiurim, and future volumes, visit InnerOhr.com.</i></p>
+</div>
+
+## 2.4 Backend keywords (replacing the current set)
+
+| # | Proposed field | Reason |
+|---|---|---|
+| 1 | inner ohr ohr pnimi or penimi book | New: addresses the "Inner Hour" autocorrection and the transliterations of אור פנימי |
+| 2 | jewish spiritual growth self improvement | Merges two current fields |
+| 3 | avodas hashem avodat hashem yiras shamayim | Both spellings |
+| 4 | middos mussar tikkun hanefesh character | Replaces "tikkun soul correction Judaism" |
+| 5 | dveikus deveikut emotional healing judaism | Emotional repair, covered in the chapters |
+| 6 | shalom bayis marriage speech shmiras halashon | The relationship and speech chapters |
+| 7 | arizal rabbi chaim vital teachings in english | Replaces "practical Kabbalah teachings" and connects with Shaarei Kedushah buyers |
+
+## 2.5 Categories
+
+| # | Current | Proposed |
+|---|---|---|
+| 1 | Kabbalah & Mysticism | Keep |
+| 2 | Jewish Life | Keep (practical inner growth fits this category's audience) |
+| 3 | Hasidism | **Judaism › Theology**: accurate, and shared with Shaarei Kedushah, so the two books appear together in two categories |
+
+Self-Help › Spiritual was considered and rejected, because its top titles rank within the top 2,500 of all books (see 1.6).
+
+## 2.6 New cover, title and the "Inner Hour" issue
+
+- **New cover:** approved from a commercial point of view. AWAKENING now reads clearly at thumbnail size, which is how most buyers first see a book, and אור פנימי with the InnerOhr name keeps the brand recognizable.
+- **Colon:** removing it from the cover is fine, because Amazon ignores punctuation when it compares the cover with the metadata. The KDP title, ISBN, listing and reviews stay unchanged.
+- **Byline:** the cover shows "Rabbi Yechezkel Levitz", while the listing shows "Yechezkel Levitz". An honorific is normally accepted. If KDP flags it at upload, the simplest fix is on the cover.
+- **"Inner Hour":** changing the KDP title would not solve this. The title is locked after publication, and Amazon ignores punctuation in search. What helps:
+  - keyword field 1;
+  - consistent use of the InnerOhr name;
+  - above all, direct links to amazon.com/dp/B0GWHYG79Y from InnerOhr.com, shiurim and emails. Every visit through a link, and every sale from a search for "innerohr", teaches Amazon that it is a real term.
+- **Timing:** upload the new cover together with the new keywords, categories and description, so the results can be measured from one date.
+
+## 2.7 Pricing
+
+Keep $29.99 until the book has about 10 reviews. Conversion matters more than margin at this stage. After that, a test at $32.99 is reasonable.
+
+# PART 3 — IMPLEMENTATION AND NEXT STEPS
+
+**Shaarei Kedushah (unpublished draft):**
+
+1. In KDP, open Bookshelf and choose *Edit hardcover details*.
+2. Enter the title, subtitle, contributors, publisher and ISBN as in 1.4.
+3. Paste the description HTML from the separate file.
+4. Enter the 7 keyword fields from 1.5.
+5. Select the 3 categories from 1.6.
+6. In the Pricing tab, set $26.00 and the international prices.
+7. Save as a draft. The book is published only on your final approval.
+
+**InnerOhr: Awakening (live):** upload the new cover, replace the description and keywords, and update the categories, all in one session, then *Save and Publish*. Changes usually go live within 24–72 hours, and the book stays on sale during the review.
+
+As agreed, we can enter everything in KDP for you once you approve it, or you can follow the steps above yourself.
+
+**Stage 2 (next phase):**
+
+- Author Central: one unified author page, biography and editorial reviews.
+- A+ Content for both books: interior page showcase, comparison chart and cross-promotion.
+- A review plan for both titles, the main lever for conversion.
+- Desktop and mobile checks.
+- The before/after report.
