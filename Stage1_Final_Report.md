@@ -192,7 +192,7 @@ About 2,200 characters (the KDP limit is 4,000). Your requested enhancements are
 | Categories | Kabbalah & Mysticism · Jewish Life · Hasidism | Hasidism does not fit, because the book draws on Chazal, the Zohar and the Arizal |
 | Description | Strong content | A formatting error runs the bullet list into the next paragraph. The transliteration mixes styles (*yirat*, *dveikut* / *Avodas*) |
 | Title | InnerOhr: Awakening — A Torah-Kabbalistic Guide… | Good terms; locked after publication |
-| Price | $29.99 | Within the market range; royalty about $5 per copy, because of the 499-page print cost |
+| Price | $29.99 | Within the market range. Print cost $11.64, royalty $6.36 per copy (KDP calculator) |
 
 ## 2.2 Search and competitor findings (query "Torah-Kabbalistic Guide", 9 Dec 2026)
 
@@ -316,7 +316,15 @@ Self-Help › Spiritual was considered and rejected, because its top titles rank
 
 ## 2.8 Pricing
 
-Keep $29.99 until the book has about 10 reviews. Conversion matters more than margin at this stage. After that, a test at $32.99 is reasonable.
+KDP print cost (KDP calculator, 499 pp., 6 × 9, black and white hardcover): **$11.64 per copy** in the US and Canada. The KDP minimum list price is $19.40.
+
+| List price | Royalty per copy |
+|---|---|
+| **$29.99 (current, recommended for now)** | **$6.36** |
+| $32.99 (future test) | $8.15 |
+| $34.99 | $9.35 |
+
+**Recommendation (approved):** keep $29.99 until the book has about 10 reviews, because conversion matters more than margin at this stage. Then test $32.99, which adds $1.79 per copy, and judge it against actual sales and review performance. $29.99 is in line with comparable Torah hardcovers ($25.91–$39.95).
 
 ## 2.9 Before-and-after measurement plan
 
